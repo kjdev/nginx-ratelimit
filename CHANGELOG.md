@@ -12,6 +12,10 @@ changes from upstream.
 
 ## [Unreleased]
 
+### Dependencies
+
+- Update the bundled `nxe-phase` submodule to 0.2.0
+
 ## [0.3.1] - 2026-09-04
 
 ### Fixed
